@@ -1,84 +1,632 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
-  <head>
-    <link rel="stylesheet" href="css/style.css">
-    <meta charset="utf-8">
-    <title>Sean Huxtable</title>
-  </head>
-  <body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sean Huxtable - Information Technology Professional Portfolio & Interactive Online Resume.">
+    <title>Sean Huxtable | Information Technology Professional Portfolio</title>
+    
+    <!-- Google Fonts: Outfit & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Core Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Ambient Canvas Backdrop -->
+    <canvas id="ambient-canvas"></canvas>
+    
+    <!-- Cursor Glow Effect -->
+    <div id="cursor-glow"></div>
 
-    <div class="content-boreder">
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#" class="logo">SH<span>.</span></a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
 
-      <div align="right" style ="margin-right: 50px;">
-        <a href="">HOME</a>
-        <a href="">JGRAPHY</a>
-        <a href="">RESUME</a>
-      </div>
-      <table class="table-spacing">
-        <tr>
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="hero-container">
+            <!-- Interactive Parallax Card -->
+            <div class="hero-card" id="hero-card">
+                <div class="card-glow"></div>
+                <div class="card-shine"></div>
+                <div class="card-inner">
+                    <div class="hero-left">
+                        <div class="profile-container">
+                            <div class="profile-glow"></div>
+                            <div class="profile-ring"></div>
+                            <img src="assets/profile.png" alt="Sean Huxtable Profile" class="profile-img">
+                        </div>
+                    </div>
+                    <div class="hero-right">
+                        <div class="hero-tag"><i class="fa-solid fa-circle-check"></i> Available for Full-Time & Freelance</div>
+                        <h1 class="hero-title">Sean Huxtable</h1>
+                        <h2 class="hero-subtitle">Information Technology Professional</h2>
+                        <p class="hero-description">
+                            IT Specialist & Web Engineer dedicated to bridging the gap between robust system administration, secure network design, and high-performance frontend solutions.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#projects" class="btn btn-primary">
+                                <span>View Projects</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                            <a href="#contact" class="btn btn-outline">
+                                <span>Get In Touch</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to Explore</span>
+            <div class="mouse-icon">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
 
-            <td >
-              <img src="images/me.jpeg" height="600px" class="center" style="border-radius: 30px;">
-            </td>
+    <!-- Main Content -->
+    <main>
+        <!-- About Section -->
+        <section class="section about-section" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">About Me</span>
+                    <h2 class="section-title">Designing the Digital Horizon</h2>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p class="lead-text">
+                            I am an Information Technology Professional with a strong background in IT support, systems administration, network design, and web development.
+                        </p>
+                        <p>
+                            With an autonomous background in freelance media and enterprise IT operations, I bring a unique hybrid expertise of managing complex local and cloud infrastructures, designing high-speed wireless networks, and developing secure custom web solutions. Comfortable troubleshooting in high-stress, fast-paced environments, I help businesses build and stabilize their digital foundations.
+                        </p>
+                        <div class="about-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Location</span>
+                                <span class="detail-val">Winnipeg, MB, Canada</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Role</span>
+                                <span class="detail-val">IT Specialist & Engineer</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Interactive Stats Grid -->
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-num" data-val="7">0</div>
+                            <div class="stat-desc">Years IT Experience</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-num" data-val="90">0</div>
+                            <div class="stat-desc">Staff Supported</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-num" data-val="5">0</div>
+                            <div class="stat-desc">Office Sites Managed</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-num" data-val="100">0</div>
+                            <div class="stat-desc">SLA Resolution Rate %</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-          <td>
-            <h3>
-              PROFESSIONAL PROFILE
-            </h3>
-              •	Autonomous experience in freelance media, helping businesses build, shape, and create their public image <br>
-              •	Digitally literate with proficiency in Microsoft, Adobe, Google suite programs<br>
-              •	Navigating high stress, fast paced environments comfortably<br>
-              •	Delivering high performance and task driven accuracy<br>
-              •	Organized, resourceful, and able to troubleshoot to find resolutions in a timely manner
+        <!-- Skills Section -->
+        <section class="section skills-section" id="skills">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Expertise</span>
+                    <h2 class="section-title">My Technical Toolbox</h2>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Technical Support & IT Ops Skill Card -->
+                    <div class="skills-card">
+                        <h3 class="skills-card-title"><i class="fa-solid fa-screwdriver-wrench"></i> IT Operations & Support</h3>
+                        <ul class="skills-list">
+                            <li class="skill-item">
+                                <div class="skill-info">
+                                    <span>Hardware & Software Troubleshooting</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 95%"></div></div>
+                            </li>
+                            <li class="skill-item">
+                                <div class="skill-info">
+                                    <span>Microsoft Office Suite & OS Admin</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 95%"></div></div>
+                            </li>
+                            <li class="skill-item">
+                                <div class="skill-info">
+                                    <span>AWS Cloud Infrastructure</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 75%"></div></div>
+                            </li>
+                        </ul>
+                    </div>
 
-            <hr>
+                    <!-- Networking & Security Skill Card -->
+                    <div class="skills-card">
+                        <h3 class="skills-card-title"><i class="fa-solid fa-network-wired"></i> Network & System Architecture</h3>
+                        <ul class="skills-list">
+                            <li class="skill-item">
+                                <div class="skill-info">
+                                    <span>Computer Network Design (Cisco/Meraki)</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 90%"></div></div>
+                            </li>
+                            <li class="skill-item">
+                                <div class="skill-info">
+                                    <span>VPNs, VLANs, & Network Security</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%"></div></div>
+                            </li>
+                            <li class="skill-item">
+                                <div class="skill-info">
+                                    <span>Virtual Machines & Unix/Windows Server</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 80%"></div></div>
+                            </li>
+                        </ul>
+                    </div>
 
-            <table>
-              <th>test</th>
-              <tr>
-                <td>
-                  Internet of Things Research Assistant | Humber College
-                  Etobicoke| October 2021 -  Feb 2022
-                  •	Deconstructing Covid-19 related issues and coming up with IT based solutions address said issues
-                  •	Researching IOT technology and compiling/ testing data and software applications to aid in the development of technologies aimed at reducing the impact of Covid-19
-                  <br>
-                  <br>
-                  Internet of Things Research Assistant | Humber College
-                  Etobicoke| October 2021 -  Feb 2022
-                  •	Deconstructing Covid-19 related issues and coming up with IT based solutions address said issues
-                  •	Researching IOT technology and compiling/ testing data and software applications to aid in the development of technologies aimed at reducing the impact of Covid-19
-                  <br>
-                  <br>
-                  Internet of Things Research Assistant | Humber College
-                  Etobicoke| October 2021 -  Feb 2022
-                  •	Deconstructing Covid-19 related issues and coming up with IT based solutions address said issues
-                  •	Researching IOT technology and compiling/ testing data and software applications to aid in the development of technologies aimed at reducing the impact of Covid-19
-                </td>
-                <td>
-                  University Lecturer (IT) | Jamaica Maritime University
-                  Port Royal, Jamaica | Fall Semester 2019
-                  •	Created lesson plans and collaborated with senior coordinators to deliver an exceptional learning experience to students
-                  •	Designed assignments, modules, activities, and other in class tasks and activities to stimulate a healthy learning environment in accordance with the designated lesson plans
-                  <br>
-                  <br>
-                  University Lecturer (IT) | Jamaica Maritime University
-                  Port Royal, Jamaica | Fall Semester 2019
-                  •	Created lesson plans and collaborated with senior coordinators to deliver an exceptional learning experience to students
-                  •	Designed assignments, modules, activities, and other in class tasks and activities to stimulate a healthy learning environment in accordance with the designated lesson plans
-                  <br>
-                  <br>
-                  University Lecturer (IT) | Jamaica Maritime University
-                  Port Royal, Jamaica | Fall Semester 2019
-                  •	Created lesson plans and collaborated with senior coordinators to deliver an exceptional learning experience to students
-                  •	Designed assignments, modules, activities, and other in class tasks and activities to stimulate a healthy learning environment in accordance with the designated lesson plans
-                </td>
-              </tr>
-            </table>
-          </td>
-        </tr>
-      </table>
-    </div>
+                    <!-- Creative & Web Development Card -->
+                    <div class="skills-card">
+                        <h3 class="skills-card-title"><i class="fa-solid fa-wand-magic-sparkles"></i> Creative Engineering</h3>
+                        <ul class="skills-list">
+                            <li class="skill-item">
+                                <div class="skill-info">
+                                    <span>Web Development (HTML5, CSS3, JS, PHP)</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%"></div></div>
+                            </li>
+                            <li class="skill-item">
+                                <div class="skill-info">
+                                    <span>Adobe Suite (Photoshop, Premiere, Lightroom)</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 90%"></div></div>
+                            </li>
+                            <li class="skill-item">
+                                <div class="skill-info">
+                                    <span>Photography & Creative Directing</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 90%"></div></div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
 
+        <!-- Experience Section -->
+        <section class="section experience-section" id="experience">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Journey</span>
+                    <h2 class="section-title">Professional Timeline</h2>
+                </div>
+                
+                <div class="timeline">
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2024 - Present</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-role">IT Technician</h3>
+                            <h4 class="timeline-company">TEAMS Transport</h4>
+                            <p class="timeline-desc">
+                                Troubleshoot technical hardware, software, and networking issues across multiple campuses. Maintain IT assets and security policies for a growing staff of 90+ employees. Collaborate with managers to identify IT opportunities, expand local and cloud networks, and mitigate system risk.
+                            </p>
+                            <div class="timeline-tags">
+                                <span class="tag">Network Admin</span>
+                                <span class="tag">Infrastructure</span>
+                                <span class="tag">Cloud Infrastructure</span>
+                                <span class="tag">Troubleshooting</span>
+                            </div>
+                        </div>
+                    </div>
 
-  </body>
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2022 - 2023</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-role">Technical Analyst</h3>
+                            <h4 class="timeline-company">Toronto School of Management</h4>
+                            <p class="timeline-desc">
+                                Provided tier 1/2 technical assistance across multiple campus sites. Planned and implemented computer system lab deployments, monitored security structures, maintained asset inventory audits, and met strict SLA resolution requirements.
+                            </p>
+                            <div class="timeline-tags">
+                                <span class="tag">Systems Analysis</span>
+                                <span class="tag">SLA Management</span>
+                                <span class="tag">Security Systems</span>
+                                <span class="tag">Inventory Audit</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2021 - 2022</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-role">Internet of Things Research Assistant</h3>
+                            <h4 class="timeline-company">Humber College</h4>
+                            <p class="timeline-desc">
+                                Researched IoT applications and software tools to compile telemetry data. Created digital, hardware-integrated solutions aimed at monitoring workspace parameters to reduce public health risks.
+                            </p>
+                            <div class="timeline-tags">
+                                <span class="tag">IoT Telemetry</span>
+                                <span class="tag">Embedded Systems</span>
+                                <span class="tag">Research</span>
+                                <span class="tag">Data Analysis</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 4 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2019</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-role">University Lecturer (IT)</h3>
+                            <h4 class="timeline-company">Jamaica Maritime University</h4>
+                            <p class="timeline-desc">
+                                Designed IT class assignments, lesson plans, and practical modules. Instructed undergraduate classes in technical concepts and guided hands-on network administration workshops.
+                            </p>
+                            <div class="timeline-tags">
+                                <span class="tag">Teaching</span>
+                                <span class="tag">Curriculum Design</span>
+                                <span class="tag">Network Labs</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 5 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2017 - 2018</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-role">Network Operation Control Specialist</h3>
+                            <h4 class="timeline-company">Arodyne Technologies</h4>
+                            <p class="timeline-desc">
+                                Designed and developed web applications in PHP. Configured local networks, managed firewalls and access nodes using Cisco Meraki cloud, set up VPN connections, managed virtual machine servers, and governed networks following ITIL frameworks.
+                            </p>
+                            <div class="timeline-tags">
+                                <span class="tag">PHP / MySQL</span>
+                                <span class="tag">Cisco Meraki</span>
+                                <span class="tag">VPN & VLAN</span>
+                                <span class="tag">ITIL Standards</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="section projects-section" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Portfolio</span>
+                    <h2 class="section-title">Featured Creations</h2>
+                </div>
+                
+                <!-- Filter Buttons -->
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All Work</button>
+                    <button class="filter-btn" data-filter="it-networking">IT & Networking</button>
+                    <button class="filter-btn" data-filter="web-dev">Web Development</button>
+                    <button class="filter-btn" data-filter="creative-media">Creative Media</button>
+                </div>
+                
+                <!-- Projects Grid -->
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card" data-category="it-networking">
+                        <div class="project-card-glow"></div>
+                        <div class="project-img-wrapper">
+                            <img src="assets/project1.png" alt="WIFI Mesh Project Illustration" class="project-img">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link-icon" aria-label="View Project"><i class="fa-solid fa-link"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-meta">IT Infrastructure & Wireless Design</span>
+                            <h3 class="project-title">TEAMS Transport WiFi Mesh</h3>
+                            <p class="project-text">
+                                High-speed, seamless wireless coverage deployment across cargo depots and campuses, establishing redundant links and secure staff networks.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Cisco Meraki</span>
+                                <span class="tag">WLAN</span>
+                                <span class="tag">WiFi Mesh</span>
+                                <span class="tag">Network Security</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card" data-category="it-networking">
+                        <div class="project-card-glow"></div>
+                        <div class="project-img-wrapper">
+                            <img src="assets/project2.png" alt="Computer Lab Deployment Mockup" class="project-img">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link-icon" aria-label="View Project"><i class="fa-solid fa-link"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-meta">Computer Lab & Security Systems</span>
+                            <h3 class="project-title">Mirvish Campus Deployment</h3>
+                            <p class="project-text">
+                                Orchestrated computer lab and security network setup supporting hundreds of students, planning system installations, active directories, and SLA guidelines.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">OS Deployment</span>
+                                <span class="tag">Active Directory</span>
+                                <span class="tag">Network Switch</span>
+                                <span class="tag">SLAs</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card" data-category="web-dev creative-media">
+                        <div class="project-card-glow"></div>
+                        <div class="project-img-wrapper">
+                            <img src="assets/project1.png" alt="Get That Mobile App UI" class="project-img" style="filter: hue-rotate(90deg)">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link-icon" aria-label="View Project"><i class="fa-solid fa-link"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-meta">Mobile UX Design & Frontend</span>
+                            <h3 class="project-title">"Get That" Mobile App UI</h3>
+                            <p class="project-text">
+                                Designed interactive user interface components, vector mockups, and mobile layouts for a package delivery tracking mobile application.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Figma</span>
+                                <span class="tag">Web Design</span>
+                                <span class="tag">UI/UX</span>
+                                <span class="tag">Mobile UI</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card" data-category="web-dev it-networking">
+                        <div class="project-card-glow"></div>
+                        <div class="project-img-wrapper">
+                            <img src="assets/project2.png" alt="Network Control Portal" class="project-img" style="filter: hue-rotate(180deg)">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link-icon" aria-label="View Project"><i class="fa-solid fa-link"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-meta">Web Application & Network Control</span>
+                            <h3 class="project-title">Arodyne Network Portal</h3>
+                            <p class="project-text">
+                                Created web administration tools and control portals in PHP for managing firewalls, VPNs, and local virtual server machines.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">PHP</span>
+                                <span class="tag">MySQL</span>
+                                <span class="tag">Bootstrap</span>
+                                <span class="tag">System Admin</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="project-card" data-category="web-dev creative-media">
+                        <div class="project-card-glow"></div>
+                        <div class="project-img-wrapper">
+                            <img src="assets/project1.png" alt="Wix Portfolio Interface" class="project-img" style="filter: hue-rotate(270deg)">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://sjrhux.wixsite.com/mysite" target="_blank" rel="noopener noreferrer" class="project-link-icon" aria-label="Visit Live Wix Site"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-meta">Wix Design & Creative Media</span>
+                            <h3 class="project-title">Wix Professional Portfolio</h3>
+                            <p class="project-text">
+                                Interactive personal website displaying comprehensive professional portfolios, design showcases, creative photography, and graphics.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Wix Studio</span>
+                                <span class="tag">UI/UX</span>
+                                <span class="tag">Web Design</span>
+                                <span class="tag">Media Portfolio</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6 -->
+                    <div class="project-card" data-category="web-dev creative-media">
+                        <div class="project-card-glow"></div>
+                        <div class="project-img-wrapper">
+                            <img src="assets/project2.png" alt="Video Slider Interface" class="project-img" style="filter: hue-rotate(320deg)">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://sjrhux.wixsite.com/mysite/video-slider" target="_blank" rel="noopener noreferrer" class="project-link-icon" aria-label="Visit Video Slider"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-meta">Interactive Media Component</span>
+                            <h3 class="project-title">Interactive Video Slider</h3>
+                            <p class="project-text">
+                                Responsive video carousel design integrated for fluid streaming, custom navigation controls, progress trackers, and optimized page loads.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Javascript</span>
+                                <span class="tag">HTML5 Video</span>
+                                <span class="tag">Media Slider</span>
+                                <span class="tag">Motion Design</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact-section" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Get in Touch</span>
+                    <h2 class="section-title">Let's Craft Something New</h2>
+                </div>
+                
+                <div class="contact-grid">
+                    <!-- Contact Cards / Info -->
+                    <div class="contact-info-panel">
+                        <h3 class="contact-panel-title">Contact Information</h3>
+                        <p class="contact-panel-desc">
+                            Feel free to reach out for project proposals, full-time opportunities, or just to chat about technical systems and solutions.
+                        </p>
+                        
+                        <div class="contact-details-list">
+                            <div class="contact-detail-card">
+                                <div class="contact-detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="contact-detail-text">
+                                    <h4>Email Me</h4>
+                                    <a href="mailto:Sjrhux@gmail.com">Sjrhux@gmail.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-detail-card">
+                                <div class="contact-detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="contact-detail-text">
+                                    <h4>Base Location</h4>
+                                    <p>Winnipeg, Manitoba, Canada</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Social Icons -->
+                        <div class="social-links">
+                            <a href="#" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-card">
+                        <form id="contact-form" novalidate>
+                            <!-- Web3Forms Access Key -->
+                            <input type="hidden" name="access_key" value="3ae66f62-e8f8-4511-a35d-a1e1d19a5873">
+                            
+                            <!-- Optional: HoneyPot Spam Protection -->
+                            <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="form-name">Your Name</label>
+                                    <input type="text" id="form-name" name="name" placeholder="John Doe" required>
+                                    <span class="error-msg">Name is required</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="form-email">Your Email</label>
+                                    <input type="email" id="form-email" name="email" placeholder="john@example.com" required>
+                                    <span class="error-msg">A valid email is required</span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                <input type="text" id="form-subject" name="subject" placeholder="Project Collaboration Proposal" required>
+                                <span class="error-msg">Subject is required</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Your Message</label>
+                                <textarea id="form-message" name="message" rows="6" placeholder="Hi Sean, I have an interesting project we could build..." required></textarea>
+                                <span class="error-msg">Message cannot be empty</span>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                <span>Send Message</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                            <div class="form-status" id="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p class="copyright">&copy; 2026 Sean Huxtable. Built from scratch with Vanilla HTML, CSS, and JS.</p>
+            <p class="scroll-to-top" id="scroll-to-top">
+                <span>Back to Top</span>
+                <i class="fa-solid fa-arrow-up"></i>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Floating Back to Top Button -->
+    <button id="floating-back-to-top" class="floating-btn" aria-label="Back to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Core Script -->
+    <script src="app.js"></script>
+</body>
 </html>
